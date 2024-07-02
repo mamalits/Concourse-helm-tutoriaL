@@ -1,2 +1,1 @@
-I had a great meeting.
-:smirk:
+Good to meet you!
