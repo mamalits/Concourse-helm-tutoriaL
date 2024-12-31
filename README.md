@@ -1,2 +1,1 @@
-I’ve enjoyed meeting you.
-python-javascript-translation
+It’s very nice to meet you!
