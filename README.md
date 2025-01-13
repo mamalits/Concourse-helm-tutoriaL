@@ -1,1 +1,1 @@
-AVLONLINETEST
+castor-doc-releases
