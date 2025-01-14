@@ -1,2 +1,1 @@
-7QM
-docCAL
+mi_prOYECTO
