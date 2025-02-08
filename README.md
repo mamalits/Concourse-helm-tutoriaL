@@ -1,2 +1,1 @@
-2020-08-18
-106class2ex.
+ACCCORDINgtemplate
