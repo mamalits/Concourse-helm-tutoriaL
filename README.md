@@ -1,1 +1,1 @@
-Happy to meet you!
+easy-typescript-react-chess
