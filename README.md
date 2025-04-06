@@ -1,3 +1,1 @@
-It is fun talking to you.
-:cold_face:
-:zzz:
+It was nice to have met you.
