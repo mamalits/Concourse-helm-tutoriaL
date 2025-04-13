@@ -1,3 +1,1 @@
-66ldy
-:joy:
-It was lovely meeting you!
+It’s a pleasure to meet you.
