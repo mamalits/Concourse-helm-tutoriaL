@@ -1,1 +1,1 @@
-Nice to hear from you!
+It is fun talking to you!
