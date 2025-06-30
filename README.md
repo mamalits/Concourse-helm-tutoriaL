@@ -1,2 +1,1 @@
-It’s a pleasure to meet you!
-MyStudentBioPracticePage
+basic-project-javascript
