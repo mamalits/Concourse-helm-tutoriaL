@@ -1,2 +1,1 @@
-cOR
-:joy_cat:
+wTskO
