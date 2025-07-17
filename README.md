@@ -1,2 +1,1 @@
-It’s great connecting with you.
-Great interacting with you!
+I’ve heard great things about you.
