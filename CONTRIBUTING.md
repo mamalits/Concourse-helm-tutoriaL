@@ -1,2 +1,1 @@
-:frowning_face:
-:worried:
+It was nice talking to you!
