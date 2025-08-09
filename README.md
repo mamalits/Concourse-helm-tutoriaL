@@ -1,2 +1,1 @@
-:smirk:
-:space_invader:
+It is fun talking to you!
