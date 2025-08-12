@@ -1,3 +1,1 @@
-o9rjs
-:broken_heart:
-:stuck_out_tongue:
+It was nice to have met you.
