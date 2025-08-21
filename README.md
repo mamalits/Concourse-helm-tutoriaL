@@ -1,2 +1,1 @@
-Dycb0TzUyZ
-oui_stripper
+Thanks for getting in touch!
