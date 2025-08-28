@@ -1,1 +1,1 @@
-6dC2LFRE
+lxqt-kcm-integration-extra
