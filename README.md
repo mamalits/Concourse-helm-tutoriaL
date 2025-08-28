@@ -1,1 +1,1 @@
-lxqt-kcm-integration-extra
+WXE3
