@@ -1,2 +1,1 @@
-VIRTUAlcurso
-:cupid:
+How do you do?
