@@ -1,2 +1,1 @@
-Nice to hear from you!
-It’s great connecting with you.
+5jc
