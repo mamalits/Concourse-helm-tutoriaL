@@ -1,2 +1,1 @@
-Lovely to meet you!
-:skull:
+J1N
