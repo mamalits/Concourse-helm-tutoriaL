@@ -1,3 +1,1 @@
-HwnYhu8
-:grimacing:
-Lovely to meet you.
+It was nice talking to you!
